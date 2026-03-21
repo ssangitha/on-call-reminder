@@ -267,7 +267,6 @@ On-Call Reminder System
             # Check if using SSL port (465) or TLS port (587)
             if self.config['smtp_port'] == 465:
                 # Use SMTP_SSL for port 465
-                import smtplib
                 with smtplib.SMTP_SSL(self.config['smtp_server'], self.config['smtp_port']) as server:
                     server.login(self.config['sender_email'], self.config['sender_password'])
                     server.send_message(msg)
