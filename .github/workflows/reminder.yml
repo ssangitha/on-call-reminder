@@ -2,11 +2,10 @@ name: On-Call Reminder Scheduler
 
 on:
   schedule:
-    # Runs at 10:00 AM UTC (adjust for your timezone)
     # For IST (UTC+5:30), 10:00 AM IST = 4:30 AM UTC
+    # * = every day of the month, * = every month ,* = every day of the week
     - cron: '30 4 * * *'
     
-    # Runs at 6:00 PM UTC (adjust for your timezone)
     # For IST (UTC+5:30), 6:00 PM IST = 12:30 PM UTC
     - cron: '30 12 * * *'
   
